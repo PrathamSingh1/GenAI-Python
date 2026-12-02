@@ -4,3 +4,4 @@ python -m venv venv
 venv/Scripts/Activate.ps1
 pip install --upgrade pip
 pip install aiohttp
+pip freeze > requirements.txt
