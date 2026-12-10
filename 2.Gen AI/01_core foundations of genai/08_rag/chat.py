@@ -9,15 +9,16 @@ load_dotenv()
 client = OpenAI()
 
 # Vecter Embeddings
-embeddings_model = OpenAIEmbeddings(
+embedding_model = OpenAIEmbeddings(
     model="text-embedding-3-large"
 )
 
 vector_db = QdrantVectorStore.from_existing_collection(
     url="http://localhost:6333",
     collection_name="learning_rag",
-    embedding=embeddings_model
+    embedding=embedding_model
 )
+
 
 # Take user input
 user_query = input("Ask something: ")
